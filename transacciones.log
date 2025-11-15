@@ -1,0 +1,45 @@
+[2025-11-14 20:18:12] Depósito en cuenta 123456789: +$400000.0
+[2025-11-14 20:18:29] Retiro en cuenta 147258369: -$1000000.0
+[2025-11-14 20:18:43] Interés aplicado a 123456789: +$48000.0
+[2025-11-14 20:18:43] Procesamiento mensual de cuenta 123456789
+[2025-11-14 20:18:43] Rendimiento aplicado a 147258369: +$160000.0
+[2025-11-14 20:18:43] Procesamiento mensual de cuenta 147258369
+[2025-11-14 20:23:28] Retiro en cuenta 1092363153: -$500000.0
+[2025-11-14 20:26:28] Retiro en cuenta 123456789: -$500000.0
+[2025-11-14 20:29:51] Depósito en cuenta 1092363153: +$500000.0
+[2025-11-14 20:29:57] Interés aplicado a 1092363153: +$30000.0
+[2025-11-14 20:29:57] Procesamiento mensual de cuenta 1092363153
+[2025-11-14 20:31:08] Depósito en cuenta 1092363153: +$500000.0
+[2025-11-14 20:31:17] Interés aplicado a 1092363153: +$40600.0
+[2025-11-14 20:31:17] Procesamiento mensual de cuenta 1092363153
+[2025-11-14 20:31:17] Comisión mensual CC 123456789: -$10000.0
+[2025-11-14 20:31:17] Procesamiento mensual de cuenta 123456789
+[2025-11-14 20:35:14] Interés aplicado a 1092363153: +$20000.0
+[2025-11-14 20:35:14] Procesamiento mensual de cuenta 1092363153
+[2025-11-14 20:35:14] Comisión mensual CC 123456789: -$10000.0
+[2025-11-14 20:35:14] Procesamiento mensual de cuenta 123456789
+[2025-11-14 20:35:33] Transferencia: 1092363153 -> 123456789 por $1020000.0
+[2025-11-14 20:37:43] Transferencia: 123456789 -> 1092363153 por $3010000.0
+[2025-11-14 20:38:56] Retiro en cuenta 1092363153: -$500000.0
+[2025-11-14 20:38:56] Depósito en cuenta 123456789: +$500000.0
+[2025-11-14 20:38:56] Transferencia: 1092363153 -> 123456789 por $500000.0
+[2025-11-14 20:39:02] Interés aplicado a 1092363153: +$10000.0
+[2025-11-14 20:39:02] Procesamiento mensual de cuenta 1092363153
+[2025-11-14 20:39:02] Comisión mensual CC 123456789: -$10000.0
+[2025-11-14 20:39:02] Procesamiento mensual de cuenta 123456789
+[2025-11-14 20:42:39] Interés aplicado a 1092363153: +$20000.0
+[2025-11-14 20:42:39] Procesamiento mensual de cuenta 1092363153
+[2025-11-14 20:42:39] Comisión mensual CC 123456789: -$10000.0
+[2025-11-14 20:42:39] Procesamiento mensual de cuenta 123456789
+[2025-11-14 20:46:03] Comisión mensual CC 002: -$100
+[2025-11-14 20:46:03] Interés aplicado a 001: +$20.0
+[2025-11-14 20:46:03] Interés aplicado a 001: +$20.0
+[2025-11-14 20:46:03] Procesamiento mensual de cuenta 001
+[2025-11-14 20:46:03] Comisión mensual CC 002: -$50
+[2025-11-14 20:46:03] Procesamiento mensual de cuenta 002
+[2025-11-14 20:46:03] Rendimiento aplicado a 003: +$100.0
+[2025-11-14 20:46:03] Procesamiento mensual de cuenta 003
+[2025-11-14 20:46:03] Rendimiento aplicado a 003: +$100.0
+[2025-11-14 20:46:03] Retiro CC 002: -$1300 (Sobregiro: -300)
+[2025-11-14 20:46:03] Retiro en cuenta 001: -$200
+[2025-11-14 20:46:03] Depósito en cuenta 002: +$200
